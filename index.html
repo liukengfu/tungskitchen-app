@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>雋荖廚房</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="雋荖廚房">
+<meta name="theme-color" content="#c8322a">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{color-scheme:light dark;--bg:#f7efe2;--ink:#2a1c12;--muted:#6e5a48;--card:#fffaf2;--line:#e2d3bd}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1612;--ink:#f3e8da;--muted:#bfae9a;--card:#2a211b;--line:#43362c}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.5 -apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;
+  padding:calc(env(safe-area-inset-top) + 20px) max(16px,env(safe-area-inset-right)) calc(env(safe-area-inset-bottom) + 24px) max(16px,env(safe-area-inset-left));
+  max-width:1100px;margin:0 auto;-webkit-user-select:none;user-select:none}
+header{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+header img{width:48px;height:48px;border-radius:12px}
+h1{font-size:26px;font-weight:900;margin:0;line-height:1.1}
+.sub{color:var(--muted);font-size:14px;margin:2px 0 0}
+.grid{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:700px){.grid{grid-template-columns:repeat(2,1fr);gap:18px}}
+@media (min-width:1000px){.grid{grid-template-columns:repeat(4,1fr)}}
+a.t{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink);background:var(--card);
+  border:1px solid var(--line);border-left:8px solid var(--c);border-radius:16px;padding:18px 16px;min-height:88px;transition:transform .12s}
+a.t:active{transform:scale(.97)}
+.ico{flex:none;width:48px;height:48px;border-radius:12px;background:var(--c);color:#fff;display:grid;place-items:center;font-size:24px}
+.txt{flex:1;min-width:0}
+.name{font-size:20px;font-weight:800;display:block}
+.what{color:var(--muted);font-size:13px;display:block}
+.arr{color:var(--c);font-size:22px;font-weight:700}
+.note{margin-top:22px;color:var(--muted);font-size:13px;border-top:1px dashed var(--line);padding-top:12px}
+</style>
+</head>
+<body>
+<header>
+  <img src="apple-touch-icon.png" alt="">
+  <div><h1>雋荖廚房</h1><p class="sub">訂位、訂單、考勤，點一下就開</p></div>
+</header>
+<div class="grid">
+  <a class="t" style="--c:#c8322a" href="https://tungskitchen.netlify.app/reserve" target="_blank" rel="noopener">
+    <span class="ico">📅</span><span class="txt"><span class="name">前台訂位</span><span class="what">客人訂位頁，可直接傳給客人</span></span><span class="arr">›</span></a>
+  <a class="t" style="--c:#2f7d5b" href="https://tungskitchen.netlify.app/orders" target="_blank" rel="noopener">
+    <span class="ico">🧾</span><span class="txt"><span class="name">後台訂單</span><span class="what">查看所有訂位（需登入）</span></span><span class="arr">›</span></a>
+  <a class="t" style="--c:#b7791f" href="https://script.google.com/macros/s/AKfycbxSeVqLeU7sK6d3zfbm-VdM_YvYj9k-f0mvZP8HGcDVEG4Goj0lKVWfKhDoPTbBm1wHhA/exec" target="_blank" rel="noopener">
+    <span class="ico">⏰</span><span class="txt"><span class="name">考勤打卡</span><span class="what">打卡、排班排休、薪資單（PIN 登入）</span></span><span class="arr">›</span></a>
+  <a class="t" style="--c:#2c5e8f" href="https://supabase.com/dashboard/org/vhaoiqceifweqhhobhhg" target="_blank" rel="noopener">
+    <span class="ico">🗄️</span><span class="txt"><span class="name">Supabase</span><span class="what">訂單資料庫 tungskitchen</span></span><span class="arr">›</span></a>
+</div>
+<p class="note">前台網址可給客人；後台和資料庫只給自己人用。</p>
+</body>
+</html>
